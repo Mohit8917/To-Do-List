@@ -1,0 +1,88 @@
+:root{
+    --primary-color: #c15f3c;
+    --secondary-color: #f4f3ee;
+    --text-color: #b1ada1;
+    --white-color: #ffffff;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    background-color: var(--secondary-color);
+}
+
+.to-do-header{
+    height: 7.5%;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap:10px;
+    padding: 10px;
+}
+
+#inp{
+    height: 100%;
+    width: 75%;
+    border-radius: 6px;
+    outline: none;
+    border: 0.5px solid var(--text-color);
+    padding: 0 8px;
+}
+
+#addBtn{
+    height: 100%;
+    width: 25%;
+    border-radius: 6px;
+    border: 0px;
+    background-color: var(--primary-color);
+    color: var(--white-color);
+}
+
+.to-do-body{
+    height: 92.5%;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    overflow-y: auto;
+}
+
+.list-item{
+    width: 100%;
+    background-color: white;
+    /* box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.1); */
+    border: 1px solid var(--text-color);
+    border-radius: 10px;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.list-item p{
+    font-size: 1.2rem;
+}
+
+.list-item div{
+    display: flex;
+    align-items: center;
+    gap:12px;
+}
+
+.list-item button{
+    padding: 10px 18px;
+    border: none;
+    border-radius: 12px;
+    outline: none;
+    color: white;
+}
+
+.edit-btn,.save-btn{
+    background-color: #c15f3c;
+}
+.delete-btn,.cancel-btn{
+    background-color: #c13c3c;
+}
